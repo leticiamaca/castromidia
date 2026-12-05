@@ -10,7 +10,7 @@ const TEAM_DATA = [
   {
     id: 1,
     nome: "Gustavo Castro",
-    cargo: "CCEO da Agência Castro Mídia e Head de Operações Gerais, responsável pela liderança estratégica, gestão de projetos e desenvolvimento de soluções voltadas ao crescimento e à excelência empresarial",
+    cargo: "CEO da Agência Castro Mídia e Head de Operações Gerais, responsável pela liderança estratégica, gestão de projetos e desenvolvimento de soluções voltadas ao crescimento e à excelência empresarial",
     foto: "../../../public/gustavo.jpeg",
   },
   {

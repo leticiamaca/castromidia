@@ -1,7 +1,7 @@
 const STATS = [
   {
     icon: UserGroupIcon,
-    text: "+ de 1.500 clientes atendidos",
+    text: "+ de 100 clientes atendidos",
   },
   {
     icon: StarIcon,
