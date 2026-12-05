@@ -14,7 +14,7 @@ export default function Contato() {
               Entre em contato
             </p>
             <div className="h-[1.5px] w-12 bg-gradient-to-r from-silver to-rose" />
-            <h2 className="font-display text-4xl font-bold leading-tight md:text-5xl xl:text-6xl text-[#908f94]">
+            <h2 className="font-display text-4xl font-bold leading-tight xl:text-6xl text-[#908f94]">
               Pronto para sua próxima{" "}
               <span className="text-[#E8E8E8]">jogada estratégica?</span>
             </h2>
@@ -37,7 +37,7 @@ export default function Contato() {
           <div className="absolute -inset-8 -z-10 rounded-[36px] bg-gold/15 blur-3xl" />
           <div className="overflow-hidden rounded-[28px]">
             <img
-              src="/imagemSobre.jpg"
+              src="/rainhaecavalo.jpeg"
               alt="Especialista Castro Mídia"
               className="h-[420px] w-full object-cover object-top md:h-[520px]"
             />

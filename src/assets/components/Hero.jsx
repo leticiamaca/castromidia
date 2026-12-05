@@ -1,4 +1,4 @@
-import fotomobile from "../../../public/logo-castro-midia-header.png";
+import fotomobile from "../../../public/coroa-rainha.png";
 import HeroContent from "./HeroContent";
 
 export default function HeroSection() {
@@ -15,7 +15,7 @@ export default function HeroSection() {
           <img
             src={fotomobile}
             alt="Logo Castro Mídia"
-            className="relative z-10 w-[88%] max-w-[520px] md:w-[68%] xl:w-full xl:max-w-[640px]"
+            className="relative w-[150px] z-10 rounded-[36px] object-cover object-top md:w-[200px] xl:w-[400px]"
           />
         </div>
       </div>

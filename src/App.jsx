@@ -12,8 +12,7 @@ import Footer from "./assets/components/Footer";
 import TestimonialsCarousel from "./assets/components/Testimonialscarousel";
 import Equipe from "./assets/components/Equipe";
 import FAQ from "./assets/components/Faq";
-import Marcas from "./assets/components/Marcas";
-
+import Trafego from "./assets/components/CursoTrafego";
 export default function App() {
   return (
     <>
@@ -22,8 +21,8 @@ export default function App() {
         <Hero />
         <Equipe />
         <Servicos />
-        <Marcas />
         <Cases />
+        <Trafego />
         <TestimonialsCarousel />
         <FAQ />
         <Contato />

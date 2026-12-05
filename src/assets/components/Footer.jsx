@@ -15,12 +15,11 @@ const NAV_LINKS = [
 const CONTATOS = [
   { label: '11 96042-5773', href: 'https://wa.me/5511952992652', Icon: WhatsAppIcon },
   { label: '@castro.midia', href: 'https://www.instagram.com/castro.midia/', Icon: InstagramIcon },
-  { label: 'contato@castromidia.com', href: 'mailto:contato@castromidia.com', Icon: EmailIcon },
 ];
 
 export default function Footer() {
   return (
-    <footer className="bg-[#080808] border-t border-[#55565A] px-6 pt-20 pb-8 lg:px-8">
+    <footer className="bg-[#080808] px-6 pt-20 pb-8 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="grid gap-12 md:grid-cols-[minmax(0,1.3fr)_minmax(0,0.8fr)_minmax(0,1fr)]">
           {/* Marca */}

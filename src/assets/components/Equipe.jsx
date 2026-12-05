@@ -1,5 +1,4 @@
 import WhatsAppButton from "./WhatsAppButton";
-
 // TAMANHO DOS CARDS (em pixels): mude só estes dois números.
 const LARGURA_CARD = 300;
 const ALTURA_FOTO = 340;
@@ -10,25 +9,25 @@ const ALTURA_FOTO = 340;
 const TEAM_DATA = [
   {
     id: 1,
-    nome: "Nome do Colaborador",
-    cargo: "Cargo",
-    foto: "",
+    nome: "Gustavo Castro",
+    cargo: "CCEO da Agência Castro Mídia e Head de Operações Gerais, responsável pela liderança estratégica, gestão de projetos e desenvolvimento de soluções voltadas ao crescimento e à excelência empresarial",
+    foto: "../../../public/gustavo.jpeg",
   },
   {
     id: 2,
-    nome: "Nome do Colaborador",
-    cargo: "Cargo",
-    foto: "",
+    nome: "Nalia Assis",
+    cargo: "Head de Conteúdo e Planejamento Estratégico, atuando na gestão de redes sociais, desenvolvimento de estratégias de comunicação e inovação, conectando criatividade e planejamento para fortalecer marcas e potencializar resultados",
+    foto: "../../../public/natalia.jpeg",
   },
   {
     id: 3,
-    nome: "Nome do Colaborador",
-    cargo: "Cargo",
-    foto: "",
+    nome: "Letícia Marques",
+    cargo: "Letícia  designer, diretora artística e programadora web, responsável pelo desenvolvimento visual, criação de identidades digitais e construção de soluções web, unindo criatividade, estratégia e tecnologia",
+    foto: "../../../public/leticia.jpeg",
   },
   {
     id: 4,
-    nome: "Nome do Colaborador",
+    nome: "Neandro",
     cargo: "Cargo",
     foto: "",
   },
@@ -79,7 +78,7 @@ export default function Equipe() {
 
               <div className="border-t border-white/15 px-4 py-5 text-center">
                 <h3 className="text-xl font-black text-white">{nome}</h3>
-                <p className="mt-1 text-xs font-bold uppercase tracking-wider text-[#E4E4E6]">
+                <p className="mt-1 text-[15px] text-[#E4E4E6]">
                   {cargo}
                 </p>
               </div>

@@ -15,6 +15,8 @@ const IMAGENS = [
   { src: "/relato3.jpeg", alt: "Depoimento 3", href: "#" },
   { src: "/relato4.jpeg", alt: "Depoimento 4", href: "#" },
   { src: "/relato5.jpeg", alt: "Depoimento 5", href: "#" },
+  { src: "/relato6.png", alt: "Depoimento 6", href: "#" },
+  { src: "/relato7.jpeg", alt: "Depoimento 7", href: "#" }
 ];
 
 /* ─── Card de imagem ─────────────────────────────────────────────────────── */

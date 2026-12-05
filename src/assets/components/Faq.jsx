@@ -50,7 +50,7 @@ export default function FAQ() {
             Tire suas dúvidas
           </p>
           <div className="divider !bg-none !bg-[#E4E4E6]" />
-          <h2 className="font-display text-2xl md:text-4xl text-white">
+          <h2 className="font-display text-4xl md:text-6xl text-white">
             Perguntas frequentes
           </h2>
         </Motion.div>

@@ -21,13 +21,13 @@ const RESULTADOS = [
   },
   {
     desc: "Experiência consolidada em tráfego pago, vendas e estratégia.",
-    valorNum: 14,
+    valorNum: 10,
     prefix: "+",
     legenda: "anos de experiência",
   },
   {
-    desc: "Atuação em diferentes nichos com acompanhamento próximo.",
-    valorNum: 3,
+    desc: "Nichos atendidos",
+    valorNum: 10,
     prefix: "+",
     legenda: "segmentos atendidos",
   },
@@ -57,7 +57,7 @@ export default function Cases() {
             Resultados reais
           </p>
           <div className="divider !bg-none !bg-[#55565A]" />
-          <h2 className="text-5xl md:text-6xl lg:text-7xl font-black text-[#55565A]">
+          <h2 className="text-4xl md:text-6xl lg:text-7xl font-black text-[#55565A]">
             Resultados <span className="text-[#080808]">que impactam</span>
           </h2>
           <p className="font-body text-base md:text-lg text-[#55565A] max-w-2xl mx-auto mt-6">

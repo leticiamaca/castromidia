@@ -5,7 +5,7 @@ const STATS = [
   },
   {
     icon: StarIcon,
-    text: "+ de 14 anos de experiência",
+    text: "10 anos de experiência",
   },
   {
     icon: ShieldCheckIcon,

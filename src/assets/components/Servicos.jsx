@@ -29,7 +29,7 @@ const SERVICES = [
     bgHover: "group-hover:bg-white/20",
     spot: "232, 232, 232",
     titulo: "Meta Ads",
-    desc: "Facebook e Instagram com segmentação avançada, criativos que convertem e testes A/B constantes.",
+    desc: "Facebook e Instagram com segmentação avançada, criativos que convertem e otimizações diárias.",
     icon: (
       <path
         strokeLinecap="round"
