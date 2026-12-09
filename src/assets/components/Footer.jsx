@@ -96,7 +96,7 @@ export default function Footer() {
             rel="noreferrer"
           >
             Desenvolvido por{" "}
-            <span className="font-medium text-white">Annalix Digital</span>
+            <span className="font-medium text-white"> Letícia de Marques em parceria com Annalix Digital</span>
           </a>
         </div>
       </div>

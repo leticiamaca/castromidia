@@ -17,19 +17,19 @@ const TEAM_DATA = [
     id: 2,
     nome: "Nalia Assis",
     cargo: "Head de Conteúdo e Planejamento Estratégico, atuando na gestão de redes sociais, desenvolvimento de estratégias de comunicação e inovação, conectando criatividade e planejamento para fortalecer marcas e potencializar resultados",
-    foto: "../../../public/natalia.jpeg",
+    foto: "/natalia.jpeg",
   },
   {
     id: 3,
     nome: "Letícia Marques",
     cargo: "Letícia  designer, diretora artística e programadora web, responsável pelo desenvolvimento visual, criação de identidades digitais e construção de soluções web, unindo criatividade, estratégia e tecnologia",
-    foto: "../../../public/leticia.jpeg",
+    foto: "/leticia.jpeg",
   },
   {
     id: 4,
     nome: "Neandro",
-    cargo: "Cargo",
-    foto: "",
+    cargo: "Head de Operações de Tráfego Pago, responsável pela gestão e otimização de campanhas nas plataformas Google Ads, Meta Ads e TikTok Ads, desenvolvendo estratégias de mídia orientadas à performance e aos resultados.",
+    foto: "/neandro.jpeg",
   },
 ];
 

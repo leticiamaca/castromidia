@@ -10,13 +10,12 @@ export default function HeroContent() {
 
       <div className="max-w-3xl space-y-4">
         <h1 className="text-3xl font-black leading-[1.02] text-white md:text-6xl xl:text-[3.5rem]">
-          Descubra como atrair mais clientes com{" "}
-          <span className="text-gradient">tráfego pago</span>
+        Transforme sua presença digital em oportunidades {" "}
+          <span className="text-gradient">reais de negócio.</span>
         </h1>
 
         <p className="max-w-2xl text-base leading-relaxed text-slate-300 md:text-xl xl:text-2xl">
-          Estratégias de Google Ads e Meta Ads focadas em atrair clientes mais
-          qualificados e gerar crescimento para sua empresa.
+        Estratégias inteligentes de tráfego pago, desenvolvidas para posicionar sua marca, alcançar o público certo e potencializar seus resultados.
         </p>
       </div>
 

@@ -3,8 +3,9 @@
 import { motion as Motion } from "framer-motion";
 import WhatsAppButton from "./WhatsAppButton";
 
+
 // Salve a foto na pasta /public e coloque o nome do arquivo aqui.
-const FOTO_CURSO = "/curso-trafego.jpeg";
+const FOTO_CURSO = "/trafego-pago.png";
 
 export default function CursoTrafego() {
   return (
