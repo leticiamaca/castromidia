@@ -11,7 +11,7 @@ const TEAM_DATA = [
     id: 1,
     nome: "Gustavo Castro",
     cargo: "CEO da Agência Castro Mídia e Head de Operações Gerais, responsável pela liderança estratégica, gestão de projetos e desenvolvimento de soluções voltadas ao crescimento e à excelência empresarial",
-    foto: "../../../public/gustavo.jpeg",
+    foto: "/gustavo.jpeg",
   },
   {
     id: 2,
@@ -22,7 +22,7 @@ const TEAM_DATA = [
   {
     id: 3,
     nome: "Letícia Marques",
-    cargo: "Letícia  designer, diretora artística e programadora web, responsável pelo desenvolvimento visual, criação de identidades digitais e construção de soluções web, unindo criatividade, estratégia e tecnologia",
+    cargo: "Designer, diretora artística e programadora web, responsável pelo desenvolvimento visual, criação de identidades digitais e construção de soluções web, unindo criatividade, estratégia e tecnologia",
     foto: "/leticia.jpeg",
   },
   {
